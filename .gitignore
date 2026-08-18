@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# HuggingFace / MACE checkpoint caches if run locally in-repo
+.cache/
+*.ckpt
+*.pt
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store

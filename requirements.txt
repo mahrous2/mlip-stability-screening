@@ -1,0 +1,10 @@
+# GPU-only. Requires CUDA 12+ and an NVIDIA GPU with compute capability >= 7.0.
+# Install nvalchemi-toolkit's own extras first (mace + your CUDA version):
+#   uv pip install "nvalchemi-toolkit[mace,cu13]"   # or cu12, depending on your driver
+# then:
+#   uv pip install -r requirements.txt
+
+ase>=3.23
+streamlit>=1.38
+pandas>=2.2
+torch>=2.8
